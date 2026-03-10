@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Anniversaire BERNARD — DigiWeb SARL</title>
+
+<!-- icone -->
+<link rel="icon" type="image/x-icon" href="./src/assets/logo.png">
+
+<!-- Single font: IBM Plex Sans — professional, clean, technical -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./src/css/style.css">
+
+</head>
+<body>
+
+<!-- Confetti canvas -->
+<canvas id="cvs" aria-hidden="true"></canvas>
+
+<!-- ══ NAVBAR ══════════════════════════════ -->
+<header>
+  <nav id="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="DigiWeb SARL — Accueil">
+       <div class="nav-brand-mark">
+  <img src="src/assets/logo.png" alt="DigiWeb Logo">
+</div>
+        <span class="nav-brand-name">Digi<span>Web</span> SARL</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#journey">Le Parcours</a></li>
+        <li><a href="#messages">Messages</a></li>
+        <li><a href="#memories">Galerie</a></li>
+        <li><a href="#surprise">Surprise</a></li>
+      </ul>
+
+      <a href="#surprise" class="nav-cta">
+        <i class="fa-solid fa-gift" aria-hidden="true"></i>
+        La surprise
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-controls="nav-drawer" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Menu mobile" hidden>
+    <a href="#journey" class="drawer-link"><i class="fa-solid fa-rocket" aria-hidden="true"></i>Le Parcours</a>
+    <a href="#messages" class="drawer-link"><i class="fa-solid fa-envelope-heart" aria-hidden="true"></i>Messages</a>
+    <a href="#memories" class="drawer-link"><i class="fa-solid fa-images" aria-hidden="true"></i>Galerie</a>
+    <a href="#surprise" class="drawer-link"><i class="fa-solid fa-gift" aria-hidden="true"></i>Surprise</a>
+  </div>
+</header>
+
+<!-- ══ HERO ════════════════════════════════ -->
+<main>
+<section id="hero" aria-labelledby="hero-title">
+  <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Left -->
+      <div>
+        <!-- <div class="hero-eyebrow" aria-hidden="true">
+          <span class="eyebrow-dot"></span>
+          DigiWeb SARL · Célébration 2026
+        </div> -->
+        <h1 class="hero-title" id="hero-title">
+          Joyeux<br>
+          <span class="name">Anniversaire</span><br>
+          BERNARD <span class="emoji-b" aria-label="fête">K.</span>
+        </h1>
+        <p class="hero-desc">
+          Toute l'équipe DigiWeb SARL te souhaite une année pleine de code, de succès et de bonheur. Tu es notre Code Master.
+        </p>
+        <div class="hero-actions">
+          <a href="#messages" class="btn-primary">
+            <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>
+            Voir les messages
+          </a>
+          <a href="#surprise" class="btn-primary">
+            <i class="fa-solid fa-gift" aria-hidden="true"></i>
+            La surprise
+          </a>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-photo-frame">
+         <img src="./src/assets/hero.webp" alt="Bernard, développeur DigiWeb SARL">
+          <!-- <div class="hero-photo-placeholder">
+            <i class="fa-solid fa-user-tie"></i>
+            <span>Photo de Bernard</span>
+          </div> -->
+        </div>
+
+        <div class="hero-chip chip-1">
+          <div class="chip-icon" style="background:rgba(75,132,196,.1);color:var(--c-blue);">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div>
+            Code Master
+            <span class="chip-meta">DigiWeb SARL</span>
+          </div>
+        </div>
+
+        <div class="hero-chip chip-2">
+          <div class="chip-icon" style="background:rgba(245,194,24,.12);color:var(--c-gold-deep);">
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div>
+            Top Développeur
+            <span class="chip-meta">2026</span>
+          </div>
+        </div>
+
+        <div class="hero-chip chip-3">
+          <div class="chip-icon" style="background:rgba(43,168,122,.1);color:#2ba87a;">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <div>
+            ∞ lignes de code
+            <span class="chip-meta">et compter</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ JOURNEY ════════════════════════════ -->
+<section id="journey" aria-labelledby="journey-title">
+  <div class="container">
+    <div class="journey-header reveal">
+      <div class="section-tag"><i class="fa-solid fa-route" aria-hidden="true"></i> Le Parcours de Bernard</div>
+      <h2 class="section-title" id="journey-title">Ce qui rend Bernard<br><span class="highlight">indispensable</span> chez nous</h2>
+      <p class="section-lead">Chaque jour, Bernard apporte talent, rigueur et bonne humeur à toute l'équipe DigiWeb SARL.</p>
+    </div>
+
+    <div class="journey-grid">
+      <article class="journey-card reveal d1" tabindex="0">
+        <div class="jcard-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+        <div class="jcard-num">01 — Expertise</div>
+        <h3 class="jcard-title">Architecture<br>& Code de qualité</h3>
+        <p class="jcard-desc">Bernard conçoit des architectures robustes et évolutives, du back-end au front-end, avec une rigueur exemplaire qui garantit la pérennité de chaque projet.</p>
+      </article>
+
+      <article class="journey-card reveal d2" tabindex="0">
+        <div class="jcard-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+        <div class="jcard-num">02 — Leadership</div>
+        <h3 class="jcard-title">Mentor &<br>pilier de l'équipe</h3>
+        <p class="jcard-desc">Toujours disponible pour guider les juniors, débloqué les situations complexes et créer une ambiance de travail positive et productive au quotidien.</p>
+      </article>
+
+      <article class="journey-card reveal d3" tabindex="0">
+        <div class="jcard-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+        <div class="jcard-num">03 — Impact</div>
+        <h3 class="jcard-title">Résultats<br>qui parlent d'eux-mêmes</h3>
+        <p class="jcard-desc">Applications déployées, deadlines respectées, clients satisfaits. Bernard transforme chaque défi en succès mesurable pour DigiWeb SARL.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MESSAGES ═══════════════════════════ -->
+<section id="messages" aria-labelledby="messages-title">
+  <div class="container">
+    <div class="messages-header reveal">
+      <div class="section-tag"><i class="fa-solid fa-comments" aria-hidden="true"></i> Livre d'Or</div>
+      <h2 class="section-title" id="messages-title">Tes collègues te <span class="gold">parlent</span></h2>
+      <p class="section-lead">Chaque message vient du cœur. L'équipe entière a voulu te dire quelque chose.</p>
+    </div>
+
+    <div class="countdown-stage reveal" id="cd-wrap">
+      <div class="countdown-card" role="timer" aria-live="polite" aria-label="Compte à rebours avant révélation des messages">
+        <div class="cd-label"><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> Messages révélés dans</div>
+        <div class="cd-num" id="cd-num">5</div>
+        <div class="cd-sub">Prépare-toi…</div>
+      </div>
+    </div>
+
+    <div class="messages-list" id="messages-list" role="feed" aria-label="Messages des collègues" style="display:none;"></div>
+  </div>
+</section>
+
+<!-- ══ MEMORIES ═══════════════════════════ -->
+<section id="memories" aria-labelledby="memories-title">
+  <div class="container">
+    <div class="memories-header reveal">
+      <div class="section-tag"><i class="fa-solid fa-images" aria-hidden="true"></i> Photo Memories</div>
+      <h2 class="section-title" id="memories-title">Moments <span class="highlight">inoubliables</span><br>avec Bernard</h2>
+      <p class="section-lead">Cliquez sur une photo pour voir le message qui l'accompagne.</p>
+    </div>
+
+    <div class="memories-grid" role="list">
+      <button class="mem-item wide mem-1 reveal"
+      data-img="./src/assets/hero-bg.webp"
+         role="listitem">
+        <img src="./src/assets/hero-bg.webp" alt="Lancement Projet Alpha DigiWeb 2023">
+        <div class="mem-thumb"><i class="fa-solid fa-desktop" aria-hidden="true"></i><span>Remplacer — Lancement Projet Alpha 2023</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">Projet Alpha Launch</div><span class="mem-overlay-tag">DigiWeb · 2023</span></div></div> -->
+      </button>
+
+      <button class="mem-item mem-2 reveal d1"
+      data-img="./src/assets/1.webp"
+         role="listitem">
+        <img src="./src/assets/1.webp" alt="Coffee & Code Night DigiWeb 2023">
+        <div class="mem-thumb"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i><span>Remplacer — Coffee & Code</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">Coffee & Code Night</div><span class="mem-overlay-tag">Sprint nocturne</span></div></div> -->
+      </button>
+
+      <button class="mem-item mem-3 reveal d2"
+      data-img="./src/assets/2.webp"
+        role="listitem">
+        <img src="./src/assets/2.webp" alt="Hackathon Victory DigiWeb 2024">
+        <div class="mem-thumb"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>Remplacer — Hackathon 2024</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">Hackathon Victory</div><span class="mem-overlay-tag">DigiWeb · 2024</span></div></div> -->
+      </button>
+
+      <button class="mem-item mem-4 reveal"
+      data-img="./src/assets/3.webp"
+       role="listitem">
+        <img src="./src/assets/3.webp" alt="Team Building DigiWeb 2023">
+        <div class="mem-thumb"><i class="fa-solid fa-people-arrows" aria-hidden="true"></i><span>Remplacer — Team Building</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">Team Building</div><span class="mem-overlay-tag">DigiWeb Family</span></div></div> -->
+      </button>
+
+      <button class="mem-item mem-5 reveal d1"
+      data-img="./src/assets/4.webp"
+        role="listitem">
+        <img src="./src/assets/4.webp" alt="App Launch 500K DigiWeb 2023">
+        <div class="mem-thumb"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i><span>Remplacer — App Launch 500K</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">App Launch · 500K</div><span class="mem-overlay-tag">Record DigiWeb</span></div></div> -->
+      </button>
+
+      <button class="mem-item mem-6 reveal d2"
+      data-img="./src/assets/5.webp"
+         role="listitem">
+        <img src="./src/assets/5.webp" alt="DigiWeb Academy 2024">
+        <div class="mem-thumb"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><span>Remplacer — Academy Workshop</span></div>
+        <!-- <div class="mem-overlay" aria-hidden="true"><div><div class="mem-overlay-title">DigiWeb Academy</div><span class="mem-overlay-tag">Formation interne</span></div></div> -->
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SURPRISE ═══════════════════════════ -->
+<section id="surprise" aria-labelledby="surprise-title">
+  <div class="container">
+    <div class="surprise-shell reveal">
+      <div class="surprise-ring ring-1" aria-hidden="true"></div>
+      <div class="surprise-ring ring-2" aria-hidden="true"></div>
+      <div class="surprise-ring ring-3" aria-hidden="true"></div>
+      <div class="section-tag"><i class="fa-solid fa-gift" aria-hidden="true"></i> Cadeau Spécial</div>
+      <h2 class="section-title" id="surprise-title">Ta grande<br><span class="gold" style="color:var(--c-gold)">surprise</span> t'attend</h2>
+      <p class="section-lead">L'équipe DigiWeb SARL a préparé quelque chose juste pour toi. Un seul clic suffit.</p>
+      <button class="btn-surprise" id="surprise-btn" aria-label="Découvrir ma surprise d'anniversaire">
+        <i class="fa-solid fa-gift" aria-hidden="true"></i>
+        Clique pour ta surprise
+      </button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ══ FOOTER ══════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-brand-mark">
+  <img src="src/assets/logoblanc.png" alt="DigiWeb Logo">
+</div>
+        <span class="nav-brand-name">DigiWeb SARL</span>
+        <p>Entreprise de Services Numériques (ESN) basée au Bénin portée par des talents exceptionnels comme Bernard.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero"><i class="fa-solid fa-house" aria-hidden="true"></i>Accueil</a></li>
+          <li><a href="#journey"><i class="fa-solid fa-route" aria-hidden="true"></i>Le Parcours</a></li>
+          <li><a href="#messages"><i class="fa-solid fa-comments" aria-hidden="true"></i>Messages</a></li>
+          <li><a href="#memories"><i class="fa-solid fa-images" aria-hidden="true"></i>Galerie</a></li>
+          <li><a href="#surprise"><i class="fa-solid fa-gift" aria-hidden="true"></i>Surprise</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <br>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-envelope" aria-hidden="true"></i>info@digiweb.bj</a></li>
+          <li><a href="#"><i class="fa-solid fa-phone" aria-hidden="true"></i>+229 01 69 61 99 99 </a></li>
+          <a href="https://www.digiweb.bj" target="_blank" rel="noopener noreferrer"></a><li><a href="https://www.digiweb.bj" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>www.digiweb.bj</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i>Software Design</a></li>
+          <li><a href="#"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>Mobile & Web</a></li>
+          <li><a href="#"><i class="fa-solid fa-gears" aria-hidden="true"></i>DevOps</a></li>
+          <!-- <li><a href="#"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i>Consulting</a></li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <strong>DigiWeb SARL</strong> — Tous droits réservés</p>
+      <p>Fait avec <i class="fa-solid fa-heart" style="color:#e8437a;" aria-label="amour"></i> pour <strong>BERNARD</strong></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MUSIC BTN ════════════════════════════ -->
+
+<!-- Music Player -->
+<div class="music-player" id="musicPlayer" onclick="toggleMusic()">
+  <div class="music-icon" id="musicIcon">
+    <i class="fas fa-music"></i>
+  </div>
+  <!-- <span class="music-label" id="musicLabel"></span> -->
+  <div style="display:none;" class="music-bars ">
+    <span></span><span></span><span></span><span></span>
+  </div>
+</div>
+<audio id="bgMusic" loop>
+  <source src="./src/assets/3.mp3" type="audio/mp3">
+</audio>
+
+<!-- ══ GALLERY MODAL ════════════════════════ -->
+<div  class="modal-bg " id="mem-modal" role="dialog" aria-modal="true" aria-labelledby="mem-modal-title" hidden>
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeModal('mem-modal')" aria-label="Fermer">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <div class="mem-popup-img">
+        <img alt="" id="mem-modal-img">
+      <div class="mem-popup-thumb" id="mem-modal-thumb">
+        <i class="fa-solid fa-image" aria-hidden="true"></i>
+      </div>
+    </div>
+    <h3 class="modal-title" id="mem-modal-title">Titre</h3>
+    <p class="modal-body" id="mem-modal-body">Message</p>
+    <button class="btn-primary" onclick="closeModal('mem-modal')" style="margin:0 auto;">
+      <i class="fa-solid fa-check" aria-hidden="true"></i>
+      Fermer
+    </button>
+  </div>
+</div>
+
+
+
+<!-- ══ SURPRISE MODAL ═══════════════════════ -->
+<div  class="modal-bg" id="surprise-modal" role="dialog" aria-modal="true" aria-labelledby="surprise-modal-title" hidden>
+  <div class="modal-card">
+    <center>
+
+      <button class="modal-close" onclick="closeModal('surprise-modal')" aria-label="Fermer">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="width-100">
+        <div class="modal-icon-circle ">
+          <i class="fa-solid fa-medal" aria-hidden="true"></i>
+        </div>
+      </div>
+    </center>
+    <h2 class="modal-title" id="surprise-modal-title">Félicitations, Bernard !</h2>
+    <p class="modal-body">L'équipe DigiWeb SARL est fière de te décerner le titre officiel de :</p>
+    <div class="badge-block" aria-label="Badge Code Master Bernard">
+      <div class="badge-eyebrow">Certificat d'Excellence · DigiWeb SARL · 2026</div>
+      <div class="badge-tier"><i class="fa-solid fa-star" aria-hidden="true"></i> CODE MASTER <i class="fa-solid fa-star" aria-hidden="true"></i></div>
+      <div class="badge-name">BERNARD</div>
+      <div class="badge-company">Développeur Exceptionnel · DigiWeb SARL</div>
+      <center>
+
+        <div style="margin-top: 10px;" class="badge-seal"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
+      </center>
+    </div>
+    <p class="modal-body" style="font-size:var(--t-sm);margin-bottom:var(--sp-5);">
+      Merci pour ton dévouement, ta créativité et ton talent qui font briller DigiWeb chaque jour. Bonne fête !
+    </p>
+    <button class="btn-download" onclick="downloadBadge()" aria-label="Télécharger mon badge Code Master">
+      <i class="fa-solid fa-download" aria-hidden="true"></i>
+      Télécharger mon badge
+    </button>
+  </div>
+</div>
+
+<script src="./src/js/scripts.js"></script>
+</body>
+</html>
