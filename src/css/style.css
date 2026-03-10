@@ -210,7 +210,7 @@ h2.section-title .gold { color: var(--c-gold-deep); }
   padding-bottom: var(--sp-20);
   display: flex; align-items: center;
 
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(191, 191, 191, 0.586), rgba(131, 177, 255, 0.656)), url(./src/assets/hero-bg2.webp);
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(191, 191, 191, 0.586), rgba(131, 177, 255, 0.656)), url(../assets/hero-bg2.webp);
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
