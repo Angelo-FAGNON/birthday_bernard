@@ -131,8 +131,10 @@ function openModal(id) {
 }
 function closeModal(id) {
   const el = document.getElementById(id);
-  el.classList.remove('open');
-  setTimeout(() => el.setAttribute('hidden', ''), 350);
+  if (el) {
+    el.classList.remove('open');
+    setTimeout(() => el.setAttribute('hidden', ''), 350);
+  }
 }
 
 // Close on backdrop click
@@ -166,6 +168,7 @@ const MEM_COLORS = {
 
 document.querySelectorAll('.mem-item').forEach(item => {
   item.addEventListener('click', e => {
+    const img    = item.dataset.img;
     const title  = item.dataset.title;
     const tag    = item.dataset.tag;
     const msg    = item.dataset.msg;
@@ -173,8 +176,9 @@ document.querySelectorAll('.mem-item').forEach(item => {
     const icon   = MEM_ICONS[color] || 'fa-image';
     const bg     = MEM_COLORS[color] || 'var(--c-blue)';
 
-    document.getElementById('mem-modal-title').textContent = title;
-    document.getElementById('mem-modal-body').textContent  = msg;
+    document.getElementById('mem-modal-img').src = img;
+    // document.getElementById('mem-modal-title').textContent = title;
+    // document.getElementById('mem-modal-body').textContent  = msg;
     const thumb = document.getElementById('mem-modal-thumb');
     thumb.style.background = bg;
     thumb.innerHTML = `<i class="fa-solid ${icon}" style="font-size:3rem;opacity:.6;color:rgba(255,255,255,.8);"></i><span style="font-size:.8rem;font-weight:500;color:rgba(255,255,255,.6);margin-top:8px;">${tag}</span>`;
@@ -346,27 +350,5 @@ function downloadBadge() {
 
 
 
-  const items = document.querySelectorAll(".mem-item");
 
-items.forEach(item => {
-
-  item.addEventListener("click", function(){
-
-    const img = this.dataset.img;
-    const title = this.dataset.title;
-    const message = this.dataset.message;
-
-    document.getElementById("mem-modal-img").src = img;
-    document.getElementById("mem-modal-title").textContent = title;
-    document.getElementById("mem-modal-body").textContent = message;
-
-    document.getElementById("mem-modal").hidden = false;
-
-  });
-
-});
-
-function closeModal(){
-  document.getElementById("mem-modal").hidden = true;
-}
 
